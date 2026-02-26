@@ -1,0 +1,145 @@
+import { User, Timesheet, TimesheetEntry } from "../../types";
+
+export const mockUsers: User[] = [
+  { id: "1", name: "Alex Johnson", email: "alex@example.com" },
+  { id: "2", name: "Sam Rivera", email: "sam@example.com" },
+  { id: "3", name: "Taylor Morgan", email: "taylor@example.com" },
+];
+
+export const mockTimesheets: Timesheet[] = [
+  {
+    id: "1",
+    weekStartDate: "Jan 21",
+    weekEndDate: "Jan 27",
+    project: "Homepage Development",
+    label: "Frontend",
+    status: "in_progress",
+    progress: 60,
+    totalHours: 24,
+  },
+  {
+    id: "2",
+    weekStartDate: "Jan 14",
+    weekEndDate: "Jan 20",
+    project: "Mobile App Redesign",
+    label: "Design",
+    status: "completed",
+    progress: 100,
+    totalHours: 40,
+  },
+  {
+    id: "3",
+    weekStartDate: "Jan 07",
+    weekEndDate: "Jan 13",
+    project: "API Integration",
+    label: "Backend",
+    status: "not_started",
+    progress: 0,
+    totalHours: 0,
+  },
+  {
+    id: "4",
+    weekStartDate: "Dec 31",
+    weekEndDate: "Jan 06",
+    project: "Dashboard Analytics",
+    label: "Frontend",
+    status: "completed",
+    progress: 100,
+    totalHours: 35,
+  },
+  {
+    id: "5",
+    weekStartDate: "Dec 24",
+    weekEndDate: "Dec 30",
+    project: "User Authentication",
+    label: "Backend",
+    status: "in_progress",
+    progress: 45,
+    totalHours: 18,
+  },
+];
+
+export const mockTimesheetEntries: TimesheetEntry[] = [
+  // Timesheet 1 – Jan 21-27
+  {
+    id: "e1",
+    timesheetId: "1",
+    project: "Homepage Development",
+    taskName: "Homepage Development",
+    date: "Jan 21",
+    hours: 0.5,
+    note: "Initial setup and layout",
+  },
+  {
+    id: "e2",
+    timesheetId: "1",
+    project: "Homepage Development",
+    taskName: "Homepage Development",
+    date: "Jan 21",
+    hours: 1.5,
+    note: "Component implementation",
+  },
+  {
+    id: "e3",
+    timesheetId: "1",
+    project: "Homepage Development",
+    taskName: "Homepage Development",
+    date: "Jan 22",
+    hours: 2,
+    note: "Responsive design adjustments",
+  },
+  {
+    id: "e4",
+    timesheetId: "1",
+    project: "Homepage Development",
+    taskName: "Homepage Development",
+    date: "Jan 23",
+    hours: 3,
+    note: "Testing and bug fixes",
+  },
+  {
+    id: "e5",
+    timesheetId: "1",
+    project: "Homepage Development",
+    taskName: "Homepage Development",
+    date: "Jan 24",
+    hours: 2.5,
+    note: "Code review",
+  },
+  {
+    id: "e6",
+    timesheetId: "1",
+    project: "Homepage Development",
+    taskName: "Homepage Development",
+    date: "Jan 25",
+    hours: 1,
+    note: "Documentation update",
+  },
+  // Timesheet 2 – Jan 14-20
+  {
+    id: "e7",
+    timesheetId: "2",
+    project: "Mobile App Redesign",
+    taskName: "Wireframing",
+    date: "Jan 14",
+    hours: 4,
+    note: "Initial wireframes",
+  },
+  {
+    id: "e8",
+    timesheetId: "2",
+    project: "Mobile App Redesign",
+    taskName: "Prototyping",
+    date: "Jan 15",
+    hours: 6,
+    note: "High-fidelity prototype",
+  },
+];
+
+export const mockProjects: string[] = [
+  "Homepage Development",
+  "Mobile App Redesign",
+  "API Integration",
+  "Dashboard Analytics",
+  "User Authentication",
+];
